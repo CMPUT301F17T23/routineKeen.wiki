@@ -52,7 +52,7 @@ As a system administrator, I want the storage for each photographic image to be 
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
 
-Habit History
+# Habit History
 
 US 04.01.01
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
