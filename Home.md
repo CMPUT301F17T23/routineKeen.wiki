@@ -2,8 +2,11 @@ Welcome to the routineKeen wiki!
 
 Team Members:
 
-* Hugh Craig
-* Si He
-* Toluwanimi Akindele
-* Mikee Villanueva
-* Alex Ridgway
+* Hugh Craig (hughboi)
+* Si He (hapdag)
+* Toluwanimi Akindele (tiakindele)
+* Mikee Villanueva (vprice)
+* Alex Ridgway (aridgway120)
+
+
+# Reference Documentation
