@@ -1,4 +1,4 @@
-Habits
+**Habits**
 
 US 01.01.01
 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
@@ -24,7 +24,7 @@ As a participant, I want to see what habits I need to do today.
 US 01.08.01
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
-Habit Events
+**Habit Events**
 
 US 02.01.01
 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
@@ -47,7 +47,7 @@ As a participant, I want to delete a habit event of mine.
 US 02.07.01
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
-Profile
+**Profile**
 
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
@@ -63,7 +63,7 @@ As a participant, I want to filter my habit history list to show only a particul
 US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
-Habit Following and Sharing
+**Habit Following and Sharing**
 
 US 05.01.01
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
@@ -74,7 +74,7 @@ As a participant, I want to grant another participant permission to follow the s
 US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
-Geolocation and Maps
+**Geolocation and Maps**
 
 US 06.01.01
 As a participant, I want to optionally attach my current location to a habit event.
@@ -88,12 +88,12 @@ As a participant, I want to see a map of the recent habit events (that have loca
 US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
-Offline Behavior
+**Offline Behavior**
 
 US 07.01.01
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
-"Wow" Factor
+**"Wow" Factor**
 
 Non-trivial requirement(s) of your choice that fit with the app, on approval from your TA
 
