@@ -72,6 +72,22 @@ As a participant, I want to edit the details of a habit of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
+User Case 5: Delete a habit
 
+US 01.05.01
+As a participant, I want to delete a habit of mine.
+
+| Use Case Name | Delete a habit |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Delete an existing habit |
+| **Trigger** | Participant select a habit to delete |
+| **Precondition** | Participant has a list of at least one habit to select and delete, participant knows which habit to delete |
+| **PostCondition** | The habit selected to be deleted by the participant is deleted |
+| **Flow** | 1. Participant select a habit from their list of habits <br> 2. App prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to delete the selected habit <br> 4. App deletes the selected habit and updates the list of participant habits |
+| **Exceptions** | 1.1 Participant does not have any habits to be selected for removal |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
 
 
