@@ -8,3 +8,4 @@ User Case 1: add habit
 
 | Use Case Name | Add Habit |
 |---|---|
+| **Participating Actors** | User |
