@@ -61,7 +61,7 @@ US 04.02.01
 As a participant, I want to filter my habit history list to show only a particular type of habit.
 
 US 04.03.01
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given 
+As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word. 
 
 # Habit Following and Sharing
 
