@@ -12,7 +12,7 @@ Team Members:
 * [[User Stories|User-Stories]]
 
 ## Project Part 2
-1. [[Requirements Specification|Requirements Specification]
+1. [[Requirements Specification|Requirements Specification]]
 
 ## Project Part 3
 
