@@ -7,3 +7,4 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 User Case 1: add habit
 
 | Use Case Name | Add Habit |
+|---|---|
