@@ -13,6 +13,9 @@ Team Members:
 
 ## Project Part 2
 1. [[Requirements Specification|Requirements Specification]]
+2. [[User Interface Mockup and Storyboard|User Interface Mockup and Storyboard]]
+3. [[Release Planning|Release Planning]]
+4. [[Glossary Information and Sources|Glossary Information and Sources]]
 
 ## Project Part 3
 
