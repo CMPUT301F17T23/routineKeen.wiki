@@ -90,4 +90,22 @@ As a participant, I want to delete a habit of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
+Use case 6: Habit title and reason
+
+US 01.06.01
+As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
+
+| Use Case Name | Delete a habit |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Set a 20 characters limit on habit titles and a 30 characters limit for habit reasons |
+| **Trigger** | Participant want to add a habit with title and reason for habit |
+| **Precondition** | Participant knows the title and reasoning of their addition habits, participant knows how to navigate the application and add a new habit, participant know how to edit the details such as title and reasoning for an existing habit |
+| **PostCondition** | All habits in application have a 20 characters max for habit title, and a 30 characters max on reasoning |
+| **Flow** | |
+| **Exceptions** | 1.1 Participant does not have any habits to be selected for removal |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
 
