@@ -9,3 +9,12 @@ User Case 1: add habit
 | Use Case Name | Add Habit |
 |---|---|
 | **Participating Actors** | User |
+| **Goal** | User |
+| **Trigger** | User |
+| **Precondition** | User |
+| **PostCondition** | User |
+| **Flow** | |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts | |
