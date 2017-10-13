@@ -254,10 +254,65 @@ As a participant, I want to delete a habit event of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
+Use Case 15: Restrict Photo Size
+
+US 02.07.01
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+
+| Use Case Name | Delete Habit Event |
+|---|---|
+| **Participating Actors** | System Administrator |
+| **Goal** | Restrict photograph size to conserve space  |
+| **Trigger** | SysAdmin indicates they would like to specify a constraint |
+| **Precondition** | SysAdmin is aware of the constraint they would like to place |
+| **PostCondition** | The system photo file is restricted to 65536 bytes |
+| **Flow** | 1 . SysAdmin indicates they want to restrict image size <br> 2. System prompts SysAdmin to enter a value in bytes for photographs <br> 3. SysAdmin inputs 65536 <br> 4. System logs value and begins to constraint photograph sizes to the value. |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
 
 ## Profile
 
 ## Habit History
+
+Use case 17: View Habit History
+
+US 04.01.01
+As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
+
+| Use Case Name | View Habit History |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | View as a list, the user's habit history, sorted by most recent event first.  |
+| **Trigger** | User selects to see the habit history view. |
+| **Precondition** | Habit events have occurred, for created habits. |
+| **PostCondition** | System displays history of the habit, in the correct sorted order. |
+| **Flow** | 1. User selects habit history <br> System fetches history, displays it in a list view, and sorts it by most recent event first |
+| **Exceptions** | 2.1.1 System fails to fetch data <br> 2.1.2 Displays error to user returns to previous screen <br> 2.2.1 No habit history <br> 2.2.2 System dispalys no history alert in view|
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
+Use case 18: Filter Habit History
+
+US 04.02.01
+As a participant, I want to filter my habit history list to show only a particular type of habit.
+
+| Use Case Name | Filter Habit History |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Be able to filter habit history by a habit type. |
+| **Trigger** | User selects the filter button and selects a habit type to filter by. |
+| **Precondition** | Habit types exist. |
+| **PostCondition** | System displays habit history for only selected habit type filter. |
+| **Flow** | 1. User selects habit history <br> 2. System fetches history, displays it in a list view, and sorts it by most recent event. <br> 3. User clicks filter button <br> System fetches habit types and displays a popup list for user to choose from. <br> 5. User selects a habit type <br> 6. System filters list to only include habit history for the selected habit type. |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | View Habit History|
+| **Related Artifacts** | |
+
+
 
 ## Habit Following and Sharing
 
