@@ -1,4 +1,11 @@
 [Habits](#habits)
+[Habit Events](#habit-events)
+[Profile](#profile)
+[Habit History](#habit-history)(#habit-history)
+[Habit Following and Sharing](#habit-following-and-sharing)
+[Geolocation and Maps](#geolocation-and-maps)
+[Offline Behaviour](#offline-behaviour)
+["Wow" Factor]
 
 ## Habits
 
