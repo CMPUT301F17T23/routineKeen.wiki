@@ -1,5 +1,4 @@
 # Terms
-
 # License
 Copyright 2017 Hugh Craig, Alex Ridgway, Si He, Toluwani Akindele, Mikee Villanueva
 
