@@ -1,7 +1,7 @@
 [Habits](#habits)<br>
 [Habit Events](#habit-events)<br>
 [Profile](#profile)<br>
-[Habit History](#habit-history)(#habit-history)<br>
+[Habit History](#habit-history)<br>
 [Habit Following and Sharing](#habit-following-and-sharing)<br>
 [Geolocation and Maps](#geolocation-and-maps)<br>
 [Offline Behaviour](#offline-behaviour)<br>
