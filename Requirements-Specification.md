@@ -164,7 +164,7 @@ As a participant, I want to add a habit event to my habit history when I have do
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 10: Add Comment
+Use Case 10: Add habit event comment
 
 US 02.02.01
 As a participant, I want a habit event to have an optional comment of no more than 20 characters
