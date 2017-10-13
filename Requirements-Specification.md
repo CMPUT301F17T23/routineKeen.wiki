@@ -16,7 +16,7 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 
 | Use Case Name | Add Habit |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Add a new type of habit |
 | **Trigger** | Participant want to add a new habit |
 | **Precondition** | The participant knows the type, title, reason, and start date of habit |
@@ -34,7 +34,7 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 
 | Use Case Name | Planning Habit |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Practice the habit on certain days of the week |
 | **Trigger** | Participant plans for which days of the week the habit should occur |
 | **Precondition** | Participant knows which days of the week to practice certain habit |
@@ -52,7 +52,7 @@ As a participant, I want to view a given habit and its details.
 
 | Use Case Name | View Habit Details |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | To view the details of a habit |
 | **Trigger** | Participant select a habit to view it's details |
 | **Precondition** | Participant have a list of at least 1 habits, participant knows which one of the habit to view it's details for |
@@ -70,7 +70,7 @@ As a participant, I want to edit the details of a habit of mine.
 
 | Use Case Name | Edit Habit Details |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | The details of a selected habit is edited by the participant |
 | **Trigger** | Participant select a habit and select to edit it's details |
 | **Precondition** | Participant has at least one habit in their list of habits, participant knows which habit to edit |
@@ -81,14 +81,14 @@ As a participant, I want to edit the details of a habit of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
-User Case 5: Delete a habit
+participant Case 5: Delete a habit
 
 US 01.05.01
 As a participant, I want to delete a habit of mine.
 
 | Use Case Name | Delete a habit |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Delete an existing habit |
 | **Trigger** | Participant select a habit to delete |
 | **Precondition** | Participant has a list of at least one habit to select and delete, participant knows which habit to delete |
@@ -106,7 +106,7 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 
 | Use Case Name | Delete a habit |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Set a 20 characters limit on habit titles and a 30 characters limit for habit reasons |
 | **Trigger** | Participant want to add a habit with title and reason for habit |
 | **Precondition** | Participant knows the title and reasoning of their addition habits, participant knows how to navigate the application and add a new habit, participant know how to edit the details such as title and reasoning for an existing habit |
@@ -124,7 +124,7 @@ As a participant, I want to see what habits I need to do today.
 
 | Use Case Name | Delete a habit |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Participant is shown a list of all habits they are supposed to practice today |
 | **Trigger** | Participant selects the option to view habits scheduled for today |
 | **Precondition** | Participant knows how to navigate to the habits scheduled for today, there are habits scheduled to be practiced |
@@ -135,14 +135,14 @@ As a participant, I want to see what habits I need to do today.
 | **Extends** | |
 | **Related Artifacts** | |
 
-User Case 8: Following habits
+participant Case 8: Following habits
 
 US 01.08.01
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
 | Use Case Name | Following habits |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | To show the participant how close they are to following the scheduled habits |
 | **Trigger** | Participant selects the habit to view details |
 | **Precondition** | Participant knows which habit to select for viewing details, there exists habits for participant to view details, participant had actually scheduled habit to be practiced |
@@ -162,7 +162,7 @@ As a participant, I want to add a habit event to my habit history when I have do
 
 | Use Case Name | Add habit event |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Participant is able to add a habit event in habit history |
 | **Trigger** | Participant selects to add a habit event to the habit history |
 | **Precondition** | Participant must have done a habit before adding the event to the habit history |
@@ -180,7 +180,7 @@ As a participant, I want a habit event to have an optional comment of no more th
 
 | Use Case Name | Add Comment |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Add a comment in a habit event |
 | **Trigger** | Participant wants to add a comment to a habit event |
 | **Precondition** | Participant has at least one habit events and knows the comments the participant wants to put in |
@@ -198,7 +198,7 @@ As a participant, I want a habit event to have an optional photograph to record 
 
 | Use Case Name | Add Photo |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Add a photo in habit event |
 | **Trigger** | Participant wants to add a photo to a habit event |
 | **Precondition** | Participant has at least one habit event and has a photograph to add to the habit event |
@@ -216,7 +216,7 @@ As a participant, I want to view a given habit event and all its available detai
 
 | Use Case Name | View Habit Event |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Participant is able to see details of the Habit Event  |
 | **Trigger** | Participant selects to see details of a habit event |
 | **Precondition** | Participant has Habit Events to select and knows which event they would like to choose |
@@ -234,7 +234,7 @@ As a participant, I want to edit the details of a habit event of mine.
 
 | Use Case Name | Edit Habit Event |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Change details of Habit event  |
 | **Trigger** | Participant wants to edit event information |
 | **Precondition** | Participant has Habit Events to select |
@@ -252,7 +252,7 @@ As a participant, I want to delete a habit event of mine.
 
 | Use Case Name | Delete Habit Event |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Remove Habit event from history  |
 | **Trigger** | Participant chooses to delete habit |
 | **Precondition** | Participant has Habit Events to select and selected the event |
@@ -292,13 +292,13 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 
 | Use Case Name | View Habit History |
 |---|---|
-| **Participating Actors** | User |
-| **Goal** | View as a list, the user's habit history, sorted by most recent event first.  |
-| **Trigger** | User selects to see the habit history view. |
+| **Participating Actors** | participant |
+| **Goal** | View as a list, the participant's habit history, sorted by most recent event first.  |
+| **Trigger** | participant selects to see the habit history view. |
 | **Precondition** | Habit events have occurred, for created habits. |
 | **PostCondition** | System displays history of the habit, in the correct sorted order. |
-| **Flow** | 1. User selects habit history <br> System fetches history, displays it in a list view, and sorts it by most recent event first |
-| **Exceptions** | 2.1.1 System fails to fetch data <br> 2.1.2 Displays error to user returns to previous screen <br> 2.2.1 No habit history <br> 2.2.2 System dispalys no history alert in view|
+| **Flow** | 1. participant selects habit history <br> System fetches history, displays it in a list view, and sorts it by most recent event first |
+| **Exceptions** | 2.1.1 System fails to fetch data <br> 2.1.2 Displays error to participant returns to previous screen <br> 2.2.1 No habit history <br> 2.2.2 System dispalys no history alert in view|
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -310,12 +310,12 @@ As a participant, I want to filter my habit history list to show only a particul
 
 | Use Case Name | Filter Habit History |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Be able to filter habit history by a habit type. |
-| **Trigger** | User selects the filter button and selects a habit type to filter by. |
+| **Trigger** | participant selects the filter button and selects a habit type to filter by. |
 | **Precondition** | Habit types exist. |
 | **PostCondition** | System displays habit history for only selected habit type filter. |
-| **Flow** | 1. User selects habit history <br> 2. System fetches history, displays it in a list view, and sorts it by most recent event. <br> 3. User clicks filter button <br> System fetches habit types and displays a popup list for user to choose from. <br> 5. User selects a habit type <br> 6. System filters list to only include habit history for the selected habit type. |
+| **Flow** | 1. participant selects habit history <br> 2. System fetches history, displays it in a list view, and sorts it by most recent event. <br> 3. participant clicks filter button <br> System fetches habit types and displays a popup list for participant to choose from. <br> 5. participant selects a habit type <br> 6. System filters list to only include habit history for the selected habit type. |
 | **Exceptions** | |
 | **Includes** | |
 | **Extends** | View Habit History|
@@ -328,12 +328,12 @@ As a participant, I want to filter my habit history list to show only habit even
 
 | Use Case Name | Filter Habit History |
 |---|---|
-| **Participating Actors** | User |
+| **Participating Actors** | participant |
 | **Goal** | Be able to filter habit history by habit events whose comment text contains a given word. |
-| **Trigger** | User selects filter button, then the filter by event comment text choice, enters some text, then presses okay. |
-| **Precondition** | User has habits with events containing certain text they want to filter by. |
-| **PostCondition** | Habit history list is filtered by the text the user entered, meaning only habit events containg that comment text are present. |
-| **Flow** | 1. Steps 1-3 of Use case 18 <br> 2. User selects filter by comment text <br> 3. System prompts user for text <br> User enters text and presses okay. <br> System filters habit history by events containing text in comment section. |
+| **Trigger** | participant selects filter button, then the filter by event comment text choice, enters some text, then presses okay. |
+| **Precondition** | participant has habits with events containing certain text they want to filter by. |
+| **PostCondition** | Habit history list is filtered by the text the participant entered, meaning only habit events containg that comment text are present. |
+| **Flow** | 1. Steps 1-3 of Use case 18 <br> 2. participant selects filter by comment text <br> 3. System prompts participant for text <br> participant enters text and presses okay. <br> System filters habit history by events containing text in comment section. |
 | **Exceptions** | |
 | **Includes** | |
 | **Extends** | View Habit History|
@@ -348,47 +348,47 @@ As a participant, I want to ask another participant to follow the statuses of al
 
 | Use Case Name | Filter Habit History |
 |---|---|
-| **Participating Actors** | User |
-| **Goal** | As a user, be able to request to follow another users statuses of all their habits, and follow for each of their habits, its most recent event. |
-| **Trigger** | User searches for another participant, clicks on their profile, clicks on the follow button. |
-| **Precondition** | User has a participant in mind they would like to search for and follow. |
-| **PostCondition** | Follow request is sent to other user. |
-| **Flow** | 1. Search for other participant, select their profile <br> 2. System shows brief private view of participants account <br> 3. User selects follow on the participants profile <br> 4. System sends request to follow to other user |
+| **Participating Actors** | participant |
+| **Goal** | As a participant, be able to request to follow another participants statuses of all their habits, and follow for each of their habits, its most recent event. |
+| **Trigger** | participant searches for another participant, clicks on their profile, clicks on the follow button. |
+| **Precondition** | participant has a participant in mind they would like to search for and follow. |
+| **PostCondition** | Follow request is sent to other participant. |
+| **Flow** | 1. Search for other participant, select their profile <br> 2. System shows brief private view of participants account <br> 3. participant selects follow on the participants profile <br> 4. System sends request to follow to other participant |
 | **Exceptions** | |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
 
-User case 21: Accept Follow Request
+participant case 21: Accept Follow Request
 
 US 05.02.01
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
 | Use Case Name | Accept Follow Request |
 |---|---|
-| **Participating Actors** | Multiple Users |
-| **Goal** | User is able to accept another users request to follow them. User who sent the follow request is then able to see the habit statuses of all the users habits, and follow for each of the users habits, the most recent event. |
-| **Trigger** | User presses the accept button of a follow request from another user. |
-| **Precondition** | Another user has sent a follow request. |
-| **PostCondition** | Other user who sent follow request can now see habit statuses of this user, as well as most recent event of each of this users |
-| **Flow** | 1. User navigates to requests page by pressing a button. <br> 2. System shows a view with all follow requests from other users. <br> User accepts a follow request from another user. |
+| **Participating Actors** | Multiple participants |
+| **Goal** | participant is able to accept another participants request to follow them. participant who sent the follow request is then able to see the habit statuses of all the participants habits, and follow for each of the participants habits, the most recent event. |
+| **Trigger** | participant presses the accept button of a follow request from another participant. |
+| **Precondition** | Another participant has sent a follow request. |
+| **PostCondition** | Other participant who sent follow request can now see habit statuses of this participant, as well as most recent event of each of this participants |
+| **Flow** | 1. participant navigates to requests page by pressing a button. <br> 2. System shows a view with all follow requests from other participants. <br> participant accepts a follow request from another participant. |
 | **Exceptions** | |
 | **Includes** | Habit Follow Request |
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 21: View Followed User's Habit Statuses
+Use case 21: View Followed participant's Habit Statuses
 
 US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
-| Use Case Name | View Followed User's Habit Statuses |
+| Use Case Name | View Followed participant's Habit Statuses |
 |---|---|
-| **Participating Actors** | User |
-| **Goal** | User is able to view as a list the habit statuses of other users that they are following. The list is ordered by participant identifier then habit title.  |
-| **Trigger** | User navigates to the followed users habit feed view. |
-| **Precondition** | User is following other participants (i.e., the other participants have accepted this users follow request). |
-| **PostCondition** | User |
+| **Participating Actors** | participant |
+| **Goal** | participant is able to view as a list the habit statuses of other participants that they are following. The list is ordered by participant identifier then habit title.  |
+| **Trigger** | participant navigates to the followed participants habit feed view. |
+| **Precondition** | participant is following other participants (i.e., the other participants have accepted this participants follow request). |
+| **PostCondition** | participant |
 | **Flow** | |
 | **Exceptions** | |
 | **Includes** | Habit Follow Request, Accept Follow Request |
@@ -445,8 +445,8 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | **Trigger** | Participant selects map option on recent events page. |
 | **Precondition** | Participant must have access to a ‘recent list’ of habits and they must be able to save location in the first place. |
 | **PostCondition** | Map of habit events from the recent list, that have locations, becomes visible to participant. |
-| **Flow** | 1 . Participant selects to have a map of habit events from his/her following participants<br> 2. System fetches participants whom the user is following’s most recent habit event that have locations <br> 3. System displays a map of habit events with locations associated to participants that the user is following |
-| **Exceptions** | 1.1 User has no participants that he/she is following <br> 1.2 Participants have no recent habit events with locations <br> 2.1 System fails to fetch habit events from participants <br> 3.1 System shows locations of events with no locations <br> 3.2 System fails to show events with locations <br> 3.3 System fails to show map |
+| **Flow** | 1 . Participant selects to have a map of habit events from his/her following participants<br> 2. System fetches participants whom the participant is following’s most recent habit event that have locations <br> 3. System displays a map of habit events with locations associated to participants that the participant is following |
+| **Exceptions** | 1.1 participant has no participants that he/she is following <br> 1.2 Participants have no recent habit events with locations <br> 2.1 System fails to fetch habit events from participants <br> 3.1 System shows locations of events with no locations <br> 3.2 System fails to show events with locations <br> 3.3 System fails to show map |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -463,8 +463,8 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | **Trigger** | Participant requests nearby items. |
 | **Precondition** |Participant can get their location. |
 | **PostCondition** | Shows habit events for participant and whoever they’re following within 5km. |
-| **Flow** | 1 . Participant selects to have a map of habit events from history and history of participants who the user is following <br> 2. System fetches participant’s events with locations and participants whom the user is following’s events <br> 3. System displays events within 5 km of current location <br>|
-| **Exceptions** | 1.1 User has no participants that he/she is following <br> 1.2 Participants have no events with locations <br> 2.1 System fails to fetch habit events from history from user and participants <br> 3.1 System fails to show map <br> 3.2 System shows locations outside of 5km <br> 3.3 System shows locations of events with no locations <br> 3.4 System fails to show events with locations within 5km |
+| **Flow** | 1 . Participant selects to have a map of habit events from history and history of participants who the participant is following <br> 2. System fetches participant’s events with locations and participants whom the participant is following’s events <br> 3. System displays events within 5 km of current location <br>|
+| **Exceptions** | 1.1 participant has no participants that he/she is following <br> 1.2 Participants have no events with locations <br> 2.1 System fails to fetch habit events from history from participant and participants <br> 3.1 System fails to show map <br> 3.2 System shows locations outside of 5km <br> 3.3 System shows locations of events with no locations <br> 3.4 System fails to show events with locations within 5km |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
