@@ -332,6 +332,60 @@ As a participant, I want to filter my habit history list to show only habit even
 
 ## Habit Following and Sharing
 
+Use case 20: Habit Follow Request
+
+US 05.01.01
+As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
+
+| Use Case Name | Filter Habit History |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | As a user, be able to request to follow another users statuses of all their habits, and follow for each of their habits, its most recent event. |
+| **Trigger** | User searches for another participant, clicks on their profile, clicks on the follow button. |
+| **Precondition** | User has a participant in mind they would like to search for and follow. |
+| **PostCondition** | Follow request is sent to other user. |
+| **Flow** | 1. Search for other participant, select their profile <br> 2. System shows brief private view of participants account <br> 3. User selects follow on the participants profile <br> 4. System sends request to follow to other user |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
+User case 21: Accept Follow Request
+
+US 05.02.01
+As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
+
+| Use Case Name | Accept Follow Request |
+|---|---|
+| **Participating Actors** | Multiple Users |
+| **Goal** | User is able to accept another users request to follow them. User who sent the follow request is then able to see the habit statuses of all the users habits, and follow for each of the users habits, the most recent event. |
+| **Trigger** | User presses the accept button of a follow request from another user. |
+| **Precondition** | Another user has sent a follow request. |
+| **PostCondition** | Other user who sent follow request can now see habit statuses of this user, as well as most recent event of each of this users |
+| **Flow** | 1. User navigates to requests page by pressing a button. <br> 2. System shows a view with all follow requests from other users. <br> User accepts a follow request from another user. |
+| **Exceptions** | |
+| **Includes** | Habit Follow Request |
+| **Extends** | |
+| **Related Artifacts** | |
+
+Use case 21: View Followed User's Habit Statuses
+
+US 05.03.01
+As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
+
+| Use Case Name | View Followed User's Habit Statuses |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | User is able to view as a list the habit statuses of other users that they are following. The list is ordered by participant identifier then habit title.  |
+| **Trigger** | User navigates to the followed users habit feed view. |
+| **Precondition** | User is following other participants (i.e., the other participants have accepted this users follow request). |
+| **PostCondition** | User |
+| **Flow** | |
+| **Exceptions** | |
+| **Includes** | Habit Follow Request, Accept Follow Request |
+| **Extends** | |
+| **Related Artifacts** | |
+
 ## Geolocation and Maps
 
 ## Offline Behaviour
