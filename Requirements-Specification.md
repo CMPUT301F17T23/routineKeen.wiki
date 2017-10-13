@@ -124,7 +124,7 @@ As a participant, I want to see what habits I need to do today.
 
 | Use Case Name | Checking habits schedule |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Participant is shown a list of all habits they are supposed to practice today |
 | **Trigger** | Participant selects the option to view habits scheduled for today |
 | **Precondition** | Participant knows how to navigate to the habits scheduled for today, there are habits scheduled to be practiced |
@@ -142,7 +142,7 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 
 | Use Case Name | Following habits |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | To show the participant how close they are to following the scheduled habits |
 | **Trigger** | Participant selects the habit to view details |
 | **Precondition** | Participant knows which habit to select for viewing details, there exists habits for participant to view details, participant had actually scheduled habit to be practiced |
