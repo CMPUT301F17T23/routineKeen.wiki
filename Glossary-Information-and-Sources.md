@@ -1,8 +1,10 @@
 # Terms
-**Participant** _noun_  
-    A person who is involved in an activity.  
+### **Participant** _noun_  
+A person who is involved in an activity.  
 Source: https://www.merriam-webster.com/dictionary/participant
 ### **Dialogue Window** _noun_
+A window that pops up on the screen with options that the user can select.
+Source: https://techterms.com/definition/dialogbox
 ### **Filter** _verb_
 ### Follow
 
