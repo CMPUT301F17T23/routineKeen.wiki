@@ -126,3 +126,20 @@ As a participant, I want to see what habits I need to do today.
 | **Extends** | |
 | **Related Artifacts** | |
 
+User Case 8: Following habits
+
+US 01.08.01
+As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
+
+| Use Case Name | Following habits |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | To show the participant how close they are to following the scheduled habits |
+| **Trigger** | Participant selects the habit to view details |
+| **Precondition** | Participant knows which habit to select for viewing details, there exists habits for participant to view details, participant had actually scheduled habit to be practiced |
+| **PostCondition** | Participant is shown how close they are to following their habit practice schedules with a visual and statistical status indicator |
+| **Flow** | 1. Participant selects desired habit from participant's list of habits <br> 2. Application prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to view details of selected habit <br> 4. Application directs participant to new layout page, showing habit schedule, habit details, and visual and statistical status indicator to how closely the habit practice schedule is being followed by participant |
+| **Exceptions** | 1.1 Participant has no habits in list |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
