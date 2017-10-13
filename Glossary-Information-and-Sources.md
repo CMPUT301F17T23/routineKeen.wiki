@@ -1,5 +1,5 @@
 # Terms
-### Participant (noun)  
+### Participant (noun)
 ### Dialogue Window
 ### Filter
 ### Follow
