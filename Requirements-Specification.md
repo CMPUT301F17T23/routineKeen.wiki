@@ -182,6 +182,24 @@ As a participant, I want a habit event to have an optional comment of no more th
 | **Extends** | |
 | **Related Artifacts** | |
 
+Use Case 11: Add Photo
+
+US 02.03.01
+As a participant, I want a habit event to have an optional photograph to record what happened.
+
+| Use Case Name | Add Photo |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Add a photo in habit event |
+| **Trigger** | Participant wants to add a photo to a habit event |
+| **Precondition** | Participant has at least one habit event and has a photograph to add to the habit event |
+| **PostCondition** | Habit event includes a photograph recording the habit event |
+| **Flow** | 1 . Participant selects habit events to add photo <br> 2. System prompts participant to add photo <br> 3. Participant uploads photo <br> 4. System updates Habit events |
+| **Exceptions** | 1.1 Habit event has photo <br> 4.1 System fails to update habit events |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
 ## Profile
 
 ## Habit History
