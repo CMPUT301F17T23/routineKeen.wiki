@@ -1,6 +1,6 @@
 # Terms
 **Participant** _noun_  
-\tA person who is involved in an activity.  
+\t A person who is involved in an activity.  
 Source: https://www.merriam-webster.com/dictionary/participant
 ### **Dialogue Window** _noun_
 ### **Filter** _verb_
