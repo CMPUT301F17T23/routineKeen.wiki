@@ -471,6 +471,8 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ## Offline Behaviour
 
+Use Case 27
+
 US 07.01.01
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
