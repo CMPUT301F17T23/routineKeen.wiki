@@ -146,6 +146,24 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 
 ## Habit Events
 
+Use case 9: Add habit event
+
+US 02.01.01
+As a participant, I want to add a habit event to my habit history when I have done a habit as planned
+
+| Use Case Name | Add habit event |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Participant is able to add a habit event in habit history |
+| **Trigger** | Participant selects to add a habit event to the habit history |
+| **Precondition** | Participant must have done a habit before adding the event to the habit history |
+| **PostCondition** | Habit history shows the habit event that was done |
+| **Flow** | 1.Participant opens Habit history window <br> 2. System requests information from database <br> 3. System displays habit history contents <br> 4. Participant Chooses to add a habit event that was done <br> 5. System displays updated habit history contents |
+| **Exceptions** | 2.1 Database fails to fetch Habit history contents <br> 2.2 No habit history is displayed <br> 5.1 System does not display new habit event |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
 ## Profile
 
 ## Habit History
