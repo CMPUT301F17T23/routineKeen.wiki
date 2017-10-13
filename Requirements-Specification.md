@@ -235,6 +235,26 @@ As a participant, I want to edit the details of a habit event of mine.
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
+
+Use Case 14: Delete Habit event
+
+US 02.06.01
+As a participant, I want to delete a habit event of mine.
+
+| Use Case Name | Delete Habit Event |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Remove Habit event from history  |
+| **Trigger** | Participant chooses to delete habit |
+| **Precondition** | Participant has Habit Events to select and selected the event |
+| **PostCondition** | The habit event is removed |
+| **Flow** | 1 . Participant selects Habit event to remove from history <br> 2. System prompts Participant to confirm <br> 3. Participant confirms or cancels <br> 4. System removes items <br> 5.  System displays Habit events without the deleted event |
+| **Exceptions** | 4.1 System fails to delete event <br> 5.2 System restores deleted event |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
+
 ## Profile
 
 ## Habit History
