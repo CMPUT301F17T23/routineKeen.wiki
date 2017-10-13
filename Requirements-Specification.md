@@ -272,10 +272,10 @@ As a system administrator, I want the storage for each photographic image to be 
 |---|---|
 | **Participating Actors** | System Administrator |
 | **Goal** | Restrict photograph size to conserve space  |
-| **Trigger** | SysAdmin indicates they would like to specify a constraint |
-| **Precondition** | SysAdmin is aware of the constraint they would like to place |
-| **PostCondition** | The system photo file is restricted to 65536 bytes |
-| **Flow** | 1 . SysAdmin indicates they want to restrict image size <br> 2. System prompts SysAdmin to enter a value in bytes for photographs <br> 3. SysAdmin inputs 65536 <br> 4. System logs value and begins to constraint photograph sizes to the value. |
+| **Trigger** | Participant adds a picture to a habit event |
+| **Precondition** | Participant is adding picture to event |
+| **PostCondition** | The photo file is at most 65536 bytes |
+| **Flow** | 1 . System checks size of picture <br> 2. If size is greater than 65536 bytes, compress to less than 65536 bytes <br> 3. Save picture |
 | **Exceptions** | |
 | **Includes** | |
 | **Extends** | |
