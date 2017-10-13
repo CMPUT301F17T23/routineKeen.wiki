@@ -288,6 +288,19 @@ Use case 16: Profile
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
 
+| Use Case Name | Profile |
+|---|---|
+| **Participating Actors** | Participants |
+| **Goal** | Participant can sign up, entering a profile name, and then be uniquely identifiable well logging into the application in the future.  |
+| **Trigger** | Participant signs up for an account, or logs in with their created profile. |
+| **Precondition** | |
+| **PostCondition** | Participant is logged into the application with their unique account, habits, etc. |
+| **Flow** | 1. Create a new participant, or select to login with a preexisting account. <br> Participant is logged into the application and is distinguishable from other participants (i.e., has their own set of habits, events, etc. |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
 ## Habit History
 
 Use case 17: View Habit History
