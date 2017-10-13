@@ -1,4 +1,4 @@
-# Habits
+## Habits
 
 Use Case 1:
 
@@ -144,16 +144,16 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 | **Extends** | |
 | **Related Artifacts** | |
 
-# Habit Events
+## Habit Events
 
-# Profile
+## Profile
 
-# Habit History
+## Habit History
 
-# Habit Following and Sharing
+## Habit Following and Sharing
 
-# Geolocation and Maps
+## Geolocation and Maps
 
-# Offline Behaviour
+## Offline Behaviour
 
-# "Wow" Factor
+## "Wow" Factor
