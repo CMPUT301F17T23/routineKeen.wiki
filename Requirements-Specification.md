@@ -377,18 +377,18 @@ As a participant, I want to grant another participant permission to follow the s
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 21: View Followed participant's Habit Statuses
+Use case 21: View Followed Participant's Habit Statuses
 
 US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
-| Use Case Name | View Followed participant's Habit Statuses |
+| Use Case Name | View Followed Participant's Habit Statuses |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | participant is able to view as a list the habit statuses of other participants that they are following. The list is ordered by participant identifier then habit title.  |
 | **Trigger** | participant navigates to the followed participants habit feed view. |
 | **Precondition** | participant is following other participants (i.e., the other participants have accepted this participants follow request). |
-| **PostCondition** | participant |
+| **PostCondition** | Participant can view as a list the habit statuses of the participants they are following. The list is ordered by participant identifier then habit title. |
 | **Flow** | |
 | **Exceptions** | |
 | **Includes** | Habit Follow Request, Accept Follow Request |
