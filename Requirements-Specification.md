@@ -359,7 +359,7 @@ As a participant, I want to ask another participant to follow the statuses of al
 | **Extends** | |
 | **Related Artifacts** | |
 
-participant case 21: Accept Follow Request
+Use case 21: Accept Follow Request
 
 US 05.02.01
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
@@ -377,7 +377,7 @@ As a participant, I want to grant another participant permission to follow the s
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 21: View Followed Participant's Habit Statuses
+Use case 22: View Followed Participant's Habit Statuses
 
 US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
