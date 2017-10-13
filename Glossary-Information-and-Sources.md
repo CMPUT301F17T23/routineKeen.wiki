@@ -13,7 +13,7 @@ Refining data to only what the user needs.
 Source: https://www.techopedia.com/definition/26202/data-filtering
 ### **Follow**  
 _verb_  
-A user choosing to see all of another user's posts in their content feed.  
+Opt to see all of another user's posts in their content feed.  
 Source: https://www.bigcommerce.ca/ecommerce-answers/what-is-following/
 ### **Database**  
 _noun_  
