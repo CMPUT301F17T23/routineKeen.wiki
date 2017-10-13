@@ -16,7 +16,7 @@ As a participant, I want to add a new type of habit, giving it a brief title, re
 
 | Use Case Name | Add Habit |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Add a new type of habit |
 | **Trigger** | Participant want to add a new habit |
 | **Precondition** | The participant knows the type, title, reason, and start date of habit |
@@ -81,7 +81,7 @@ As a participant, I want to edit the details of a habit of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
-participant Case 5: Delete a habit
+Use Case 5: Delete a habit
 
 US 01.05.01
 As a participant, I want to delete a habit of mine.
@@ -282,6 +282,11 @@ As a system administrator, I want the storage for each photographic image to be 
 | **Related Artifacts** | |
 
 ## Profile
+
+Use case 18: Profile
+
+US 03.01.01
+As a participant, I want to be uniquely identifiable.
 
 ## Habit History
 
