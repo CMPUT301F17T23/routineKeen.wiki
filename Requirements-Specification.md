@@ -313,7 +313,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | **Participating Actors** | Participant |
 | **Goal** | View as a list, the participant's habit history, sorted by most recent event first.  |
 | **Trigger** | participant selects to see the habit history view. |
-| **Precondition** | Habit events have occurred, for created habits. |
+| **Precondition** | Habit events list is not empty. |
 | **PostCondition** | System displays history of the habit, in the correct sorted order. |
 | **Flow** | 1. participant selects habit history <br> System fetches history, displays it in a list view, and sorts it by most recent event first |
 | **Exceptions** | 2.1.1 System fails to fetch data <br> 2.1.2 Displays error to participant returns to previous screen <br> 2.2.1 No habit history <br> 2.2.2 System dispalys no history alert in view|
@@ -330,8 +330,8 @@ As a participant, I want to filter my habit history list to show only a particul
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Be able to filter habit history by a habit type. |
-| **Trigger** | participant selects the filter button and selects a habit type to filter by. |
-| **Precondition** | Habit types exist. |
+| **Trigger** | Participant selects the filter button and selects a habit type to filter by. |
+| **Precondition** | Habit types exist, at least one habit event exists. |
 | **PostCondition** | System displays habit history for only selected habit type filter. |
 | **Flow** | 1. participant selects habit history <br> 2. System fetches history, displays it in a list view, and sorts it by most recent event. <br> 3. participant clicks filter button <br> System fetches habit types and displays a popup list for participant to choose from. <br> 5. participant selects a habit type <br> 6. System filters list to only include habit history for the selected habit type. |
 | **Exceptions** | |
@@ -348,7 +348,7 @@ As a participant, I want to filter my habit history list to show only habit even
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Be able to filter habit history by habit events whose comment text contains a given word. |
-| **Trigger** | participant selects filter button, then the filter by event comment text choice, enters some text, then presses okay. |
+| **Trigger** | Participant selects filter button, then the filter by event comment text choice, enters some text, then presses okay. |
 | **Precondition** | participant has habits with events containing certain text they want to filter by. |
 | **PostCondition** | Habit history list is filtered by the text the participant entered, meaning only habit events containg that comment text are present. |
 | **Flow** | 1. Steps 1-3 of Use case 18 <br> 2. participant selects filter by comment text <br> 3. System prompts participant for text <br> participant enters text and presses okay. <br> System filters habit history by events containing text in comment section. |
@@ -367,7 +367,7 @@ As a participant, I want to ask another participant to follow the statuses of al
 | Use Case Name | Filter Habit History |
 |---|---|
 | **Participating Actors** | Participant |
-| **Goal** | As a participant, be able to request to follow another participants statuses of all their habits, and follow for each of their habits, its most recent event. |
+| **Goal** | As a participant, be able to request to follow another participants' statuses of all their habits, and follow for each of their habits, its most recent event. |
 | **Trigger** | participant searches for another participant, clicks on their profile, clicks on the follow button. |
 | **Precondition** | participant has a participant in mind they would like to search for and follow. |
 | **PostCondition** | Follow request is sent to other participant. |
