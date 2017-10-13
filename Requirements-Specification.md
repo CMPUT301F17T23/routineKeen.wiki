@@ -200,6 +200,41 @@ As a participant, I want a habit event to have an optional photograph to record 
 | **Extends** | |
 | **Related Artifacts** | |
 
+Use Case 12: View Habit Event
+
+US 02.04.01
+As a participant, I want to view a given habit event and all its available details.
+
+| Use Case Name | View Habit Event |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Participant is able to see details of the Habit Event  |
+| **Trigger** | Participant selects to see details of a habit event |
+| **Precondition** | Participant has Habit Events to select and knows which event they would like to choose |
+| **PostCondition** | System displays details of Habit event |
+| **Flow** | 1. Participant selects Habit event from history <br> 2. System retrieves information of Habit event <br> 3. System displays information about habit event |
+| **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
+Use Case 13: Edit Habit Event
+
+US 02.05.01
+As a participant, I want to edit the details of a habit event of mine.
+
+| Use Case Name | Edit Habit Event |
+|---|---|
+| **Participating Actors** | User |
+| **Goal** | Change details of Habit event  |
+| **Trigger** | Participant wants to edit event information |
+| **Precondition** | Participant has Habit Events to select |
+| **PostCondition** | System displays updated details of Habit event |
+| **Flow** | 1 . Participant selects Habit event to update from history <br> 2. System retrieves information of Habit event <br> 3. System prompts participant to edit existing information <br> 4. Participant inputs new information <br> 5. System updates and displays new details of event |
+| **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
 ## Profile
 
 ## Habit History
