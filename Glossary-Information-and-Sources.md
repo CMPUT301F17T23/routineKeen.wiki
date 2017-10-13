@@ -17,7 +17,7 @@ A user choosing to see all of another user's posts in their content feed.
 Source: https://www.bigcommerce.ca/ecommerce-answers/what-is-following/
 ### **Database**  
 _noun_  
-A database is a collection of information that is organized so that it can be easily accessed, managed and updated.  
+A collection of information that is organized so that it can be easily accessed, managed and updated.  
 Source: http://searchsqlserver.techtarget.com/definition/database
 
 # License
