@@ -143,3 +143,17 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
+
+# Habit Events
+
+# Profile
+
+# Habit History
+
+# Habit Following and Sharing
+
+# Geolocation and Maps
+
+# Offline Behaviour
+
+# "Wow" Factor
