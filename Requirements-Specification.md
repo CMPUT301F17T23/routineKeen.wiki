@@ -400,13 +400,8 @@ As a participant, I want to optionally attach my current location to a habit eve
 | **Trigger** | Participant selects attach current location option on a habit event. |
 | **Precondition** | Participant is able to get current location. |
 | **PostCondition** | Participant’s attached location becomes visible with the habit event. |
-| **Flow** | 1 . Participant Selects habit event to add location <br>
-2.  System Prompts Participant to add location <br>
-3.  Participant inputs their current location <br>
-4.  System updates habit events <br>|
-| **Exceptions** | 1.1 Habit event has a location <br>
-3.1 Participant must have locations/GPS on <br>
-4.1 System fails to update Habit event <br>|
+| **Flow** | 1 . Participant Selects habit event to add location <br> 2.  System Prompts Participant to add location <br> 3.  Participant inputs their current location <br> 4.  System updates habit events <br>|
+| **Exceptions** | 1.1 Habit event has a location <br> 3.1 Participant must have locations/GPS on <br> 4.1 System fails to update Habit event |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -423,14 +418,8 @@ As a participant, I want to see a map of the habit events (that have locations) 
 | **Trigger** | Participant selects map while filter for habit history is on. |
 | **Precondition** | Participant must have access to habit history list and have been able to save location. |
 | **PostCondition** | Map of habit events from the history list, that have locations, becomes visible to participant. |
-| **Flow** | 1 . Participant selects to have a map of habit events from history that have locations shown as a map <br>
-2. System fetches habit events that have location in a (filtered) history of events <br>
-3. System displays a map to the participant with locations associated to habit events <br>|
-| **Exceptions** | 1.1 There are no bait events with locations <br>
-2.1 System fails to fetch habit events from history that have locations <br>
-3.1 System shows locations of habit events with no locations <br>
-3.2 System fails to show habit events with locations <br>
-3.3 System fails to show map <br>|
+| **Flow** | 1 . Participant selects to have a map of habit events from history that have locations shown as a map <br> 2. System fetches habit events that have location in a (filtered) history of events <br> 3. System displays a map to the participant with locations associated to habit events |
+| **Exceptions** | 1.1 There are no bait events with locations <br> 2.1 System fails to fetch habit events from history that have locations <br> 3.1 System shows locations of habit events with no locations <br> 3.2 System fails to show habit events with locations <br> 3.3 System fails to show map |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -447,15 +436,8 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | **Trigger** | Participant selects map option on recent events page. |
 | **Precondition** | Participant must have access to a ‘recent list’ of habits and they must be able to save location in the first place. |
 | **PostCondition** | Map of habit events from the recent list, that have locations, becomes visible to participant. |
-| **Flow** | 1 . Participant selects to have a map of habit events from his/her following participants<br>
-2. System fetches participants whom the user is following’s most recent habit event that have locations <br>
-3. System displays a map of habit events with locations associated to participants that the user is following <br>|
-| **Exceptions** | 1.1 User has no participants that he/she is following <br>
-1.2 Participants have no recent habit events with locations <br>
-2.1 System fails to fetch habit events from participants <br>
-3.1 System shows locations of events with no locations <br>
-3.2 System fails to show events with locations <br>
-3.3 System fails to show map <br>|
+| **Flow** | 1 . Participant selects to have a map of habit events from his/her following participants<br> 2. System fetches participants whom the user is following’s most recent habit event that have locations <br> 3. System displays a map of habit events with locations associated to participants that the user is following |
+| **Exceptions** | 1.1 User has no participants that he/she is following <br> 1.2 Participants have no recent habit events with locations <br> 2.1 System fails to fetch habit events from participants <br> 3.1 System shows locations of events with no locations <br> 3.2 System fails to show events with locations <br> 3.3 System fails to show map |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -472,18 +454,11 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | **Trigger** | Participant requests nearby items. |
 | **Precondition** |Participant can get their location. |
 | **PostCondition** | Shows habit events for participant and whoever they’re following within 5km. |
-| **Flow** | 1 . Participant selects to have a map of habit events from history and history of participants who the user is following <br>
-2. System fetches participant’s events with locations and participants whom the user is following’s events <br>
-3. System displays events within 5 km of current location <br>|
-| **Exceptions** | 1.1 User has no participants that he/she is following <br>
-1.2 Participants have no events with locations <br>
-2.1 System fails to fetch habit events from history from user and participants <br>
-3.1 System fails to show map <br>
-3.2 System shows locations outside of 5km <br>
-3.3 System shows locations of events with no locations <br>
-3.4 System fails to show events with locations within 5km <br>|
+| **Flow** | 1 . Participant selects to have a map of habit events from history and history of participants who the user is following <br> 2. System fetches participant’s events with locations and participants whom the user is following’s events <br> 3. System displays events within 5 km of current location <br>|
+| **Exceptions** | 1.1 User has no participants that he/she is following <br> 1.2 Participants have no events with locations <br> 2.1 System fails to fetch habit events from history from user and participants <br> 3.1 System fails to show map <br> 3.2 System shows locations outside of 5km <br> 3.3 System shows locations of events with no locations <br> 3.4 System fails to show events with locations within 5km |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
+
 ## Offline Behaviour
 ## "Wow" Factor
