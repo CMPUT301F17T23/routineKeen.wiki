@@ -1,4 +1,4 @@
-[Habits](#habits)
+[Habits](#habits)<br>
 [Habit Events](#habit-events)
 [Profile](#profile)
 [Habit History](#habit-history)(#habit-history)
