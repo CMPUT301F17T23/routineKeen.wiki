@@ -34,7 +34,7 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 
 | Use Case Name | Planning Habit |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Practice the habit on certain days of the week |
 | **Trigger** | Participant plans for which days of the week the habit should occur |
 | **Precondition** | Participant knows which days of the week to practice certain habit |
@@ -52,7 +52,7 @@ As a participant, I want to view a given habit and its details.
 
 | Use Case Name | View Habit Details |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | To view the details of a habit |
 | **Trigger** | Participant select a habit to view it's details |
 | **Precondition** | Participant have a list of at least 1 habits, participant knows which one of the habit to view it's details for |
@@ -70,7 +70,7 @@ As a participant, I want to edit the details of a habit of mine.
 
 | Use Case Name | Edit Habit Details |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | The details of a selected habit is edited by the participant |
 | **Trigger** | Participant select a habit and select to edit it's details |
 | **Precondition** | Participant has at least one habit in their list of habits, participant knows which habit to edit |
@@ -88,7 +88,7 @@ As a participant, I want to delete a habit of mine.
 
 | Use Case Name | Delete a habit |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Delete an existing habit |
 | **Trigger** | Participant select a habit to delete |
 | **Precondition** | Participant has a list of at least one habit to select and delete, participant knows which habit to delete |
@@ -106,7 +106,7 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 
 | Use Case Name | Habit title and reason |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Set a 20 characters limit on habit titles and a 30 characters limit for habit reasons |
 | **Trigger** | Participant want to add a habit with title and reason for habit |
 | **Precondition** | Participant knows the title and reasoning of their addition habits, participant knows how to navigate the application and add a new habit, participant know how to edit the details such as title and reasoning for an existing habit |
@@ -162,7 +162,7 @@ As a participant, I want to add a habit event to my habit history when I have do
 
 | Use Case Name | Add habit event |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Participant is able to add a habit event in habit history |
 | **Trigger** | Participant selects to add a habit event to the habit history |
 | **Precondition** | Participant must have done a habit before adding the event to the habit history |
@@ -180,7 +180,7 @@ As a participant, I want a habit event to have an optional comment of no more th
 
 | Use Case Name | Add Habit Event Comment |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Add a comment in a habit event |
 | **Trigger** | Participant wants to add a comment to a habit event |
 | **Precondition** | Participant has at least one habit events and knows the comments the participant wants to put in |
@@ -198,7 +198,7 @@ As a participant, I want a habit event to have an optional photograph to record 
 
 | Use Case Name | Add Habit Event Photo |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Add a photo in habit event |
 | **Trigger** | Participant wants to add a photo to a habit event |
 | **Precondition** | Participant has at least one habit event and has a photograph to add to the habit event |
@@ -216,7 +216,7 @@ As a participant, I want to view a given habit event and all its available detai
 
 | Use Case Name | View Habit Event |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Participant is able to see details of the Habit Event  |
 | **Trigger** | Participant selects to see details of a habit event |
 | **Precondition** | Participant has Habit Events to select and knows which event they would like to choose |
@@ -234,7 +234,7 @@ As a participant, I want to edit the details of a habit event of mine.
 
 | Use Case Name | Edit Habit Event |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Change details of Habit event  |
 | **Trigger** | Participant wants to edit event information |
 | **Precondition** | Participant has Habit Events to select |
@@ -252,7 +252,7 @@ As a participant, I want to delete a habit event of mine.
 
 | Use Case Name | Delete Habit Event |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Remove Habit event from history  |
 | **Trigger** | Participant chooses to delete habit |
 | **Precondition** | Participant has Habit Events to select and selected the event |
@@ -290,7 +290,7 @@ As a participant, I want to be uniquely identifiable.
 
 | Use Case Name | Profile |
 |---|---|
-| **Participating Actors** | Participants |
+| **Participating Actors** | Participant |
 | **Goal** | Participant can sign up, entering a profile name, and then be uniquely identifiable well logging into the application in the future.  |
 | **Trigger** | Participant signs up for an account, or logs in with their created profile. |
 | **Precondition** | |
@@ -310,7 +310,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 
 | Use Case Name | View Habit History |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | View as a list, the participant's habit history, sorted by most recent event first.  |
 | **Trigger** | participant selects to see the habit history view. |
 | **Precondition** | Habit events have occurred, for created habits. |
@@ -328,7 +328,7 @@ As a participant, I want to filter my habit history list to show only a particul
 
 | Use Case Name | Filter Habit History |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Be able to filter habit history by a habit type. |
 | **Trigger** | participant selects the filter button and selects a habit type to filter by. |
 | **Precondition** | Habit types exist. |
@@ -346,7 +346,7 @@ As a participant, I want to filter my habit history list to show only habit even
 
 | Use Case Name | Filter Habit History By Habit Event Comment |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | Be able to filter habit history by habit events whose comment text contains a given word. |
 | **Trigger** | participant selects filter button, then the filter by event comment text choice, enters some text, then presses okay. |
 | **Precondition** | participant has habits with events containing certain text they want to filter by. |
@@ -366,7 +366,7 @@ As a participant, I want to ask another participant to follow the statuses of al
 
 | Use Case Name | Filter Habit History |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | As a participant, be able to request to follow another participants statuses of all their habits, and follow for each of their habits, its most recent event. |
 | **Trigger** | participant searches for another participant, clicks on their profile, clicks on the follow button. |
 | **Precondition** | participant has a participant in mind they would like to search for and follow. |
@@ -384,7 +384,7 @@ As a participant, I want to grant another participant permission to follow the s
 
 | Use Case Name | Accept Follow Request |
 |---|---|
-| **Participating Actors** | Multiple participants |
+| **Participating Actors** | Multiple Participants |
 | **Goal** | participant is able to accept another participants request to follow them. participant who sent the follow request is then able to see the habit statuses of all the participants habits, and follow for each of the participants habits, the most recent event. |
 | **Trigger** | participant presses the accept button of a follow request from another participant. |
 | **Precondition** | Another participant has sent a follow request. |
@@ -402,7 +402,7 @@ As a participant, I want to view as a list the habit statuses of the participant
 
 | Use Case Name | View Followed Participant's Habit Statuses |
 |---|---|
-| **Participating Actors** | participant |
+| **Participating Actors** | Participant |
 | **Goal** | participant is able to view as a list the habit statuses of other participants that they are following. The list is ordered by participant identifier then habit title.  |
 | **Trigger** | participant navigates to the followed participants habit feed view. |
 | **Precondition** | participant is following other participants (i.e., the other participants have accepted this participants follow request). |
