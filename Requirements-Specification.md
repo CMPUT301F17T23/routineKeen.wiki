@@ -41,7 +41,7 @@ As a participant, I want a habit to have a plan for what days of the week it sho
 | **PostCondition** | App notifies participant to practice certain habit on weekdays specified by the participant |
 | **Flow** | 1. Participant opens app <br> 2. App prompts participant to login <br> 3. Participant logs in <br> 4. App displays screen to show participant of their list of habits <br> 5. Participant selects a habit they want to plan to practice <br> 6. App prompts participant to act on the selected habit, view,edit or delete <br> 7. Participant selects to edit details of habit <br> 8. App displays new screen, showing all habit details, including which days of the week the app should notify the participant to practice the habit (default is none) <br> 9. Participant selects which days of the week should they practice the habit <br> 10. Participant selects the save button after making changes to the habit's details <br> 11. App saves the changes made by participant to database <br> 12. App re-directs participant to the participant's list of habits |
 | **Exceptions** | 4.1 Participant has no habits to be shown on the list of habits for them to select |
-| **Includes** | |
+| **Includes** | Add Habit |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -104,7 +104,7 @@ Use case 6: Habit title and reason
 US 01.06.01
 As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
-| Use Case Name | Delete a habit |
+| Use Case Name | Habit title and reason |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | Set a 20 characters limit on habit titles and a 30 characters limit for habit reasons |
@@ -122,7 +122,7 @@ Use case 7: Checking habits schedule
 US 01.07.01
 As a participant, I want to see what habits I need to do today.
 
-| Use Case Name | Delete a habit |
+| Use Case Name | Checking habits schedule |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | Participant is shown a list of all habits they are supposed to practice today |
@@ -135,7 +135,7 @@ As a participant, I want to see what habits I need to do today.
 | **Extends** | |
 | **Related Artifacts** | |
 
-participant Case 8: Following habits
+Use Case 8: Following habits
 
 US 01.08.01
 As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
@@ -178,7 +178,7 @@ Use Case 10: Add habit event comment
 US 02.02.01
 As a participant, I want a habit event to have an optional comment of no more than 20 characters
 
-| Use Case Name | Add Comment |
+| Use Case Name | Add Habit Event Comment |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | Add a comment in a habit event |
@@ -191,12 +191,12 @@ As a participant, I want a habit event to have an optional comment of no more th
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 11: Add Photo
+Use Case 11: Add Habit Event Photo
 
 US 02.03.01
 As a participant, I want a habit event to have an optional photograph to record what happened.
 
-| Use Case Name | Add Photo |
+| Use Case Name | Add Habit Event Photo |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | Add a photo in habit event |
@@ -268,7 +268,7 @@ Use Case 15: Restrict Photo Size
 US 02.07.01
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
-| Use Case Name | Delete Habit Event |
+| Use Case Name | Restrict Photo Size |
 |---|---|
 | **Participating Actors** | System Administrator |
 | **Goal** | Restrict photograph size to conserve space  |
@@ -321,12 +321,12 @@ As a participant, I want to filter my habit history list to show only a particul
 | **Extends** | View Habit History|
 | **Related Artifacts** | |
 
-Use case 19:
+Use case 19: Filter habit history by habit event comment
 
 US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
-| Use Case Name | Filter Habit History |
+| Use Case Name | Filter Habit History By Habit Event Comment |
 |---|---|
 | **Participating Actors** | participant |
 | **Goal** | Be able to filter habit history by habit events whose comment text contains a given word. |
