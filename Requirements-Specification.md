@@ -54,7 +54,7 @@ As a participant, I want to view a given habit and its details.
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | To view the details of a habit |
-| **Trigger** | Participant select a habit to view it's details |
+| **Trigger** | Participant select a habit to view its details |
 | **Precondition** | Participant have a list of at least 1 habits, participant knows which one of the habit to view it's details for |
 | **PostCondition** | Participant views the details of selected habit |
 | **Flow** | 1. Participant selects a habit from their list of habits <br> 2. App prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to view the details of the selected habit <br> 4. App displays new screen, showing all details of the habit selected |
