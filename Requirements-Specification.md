@@ -129,7 +129,7 @@ As a participant, I want to see what habits I need to do today.
 | **Trigger** | Participant selects the option to view habits scheduled for today |
 | **Precondition** | Participant knows how to navigate to the habits scheduled for today, there are habits scheduled to be practiced |
 | **PostCondition** | Participant is shown a list of habits scheduled for today |
-| **Flow** | 1. Participant selects the option to view habits scheduled for today <br> 2. Application prompts the participant with a dialog window containing a list of habits scheduled for today <br> 3. Participant selects the option on dialog window to return to the main application screen |
+| **Flow** | 1. Participant selects the option to view habits scheduled for today <br> 2. Application prompts the participant with a dialogue window containing a list of habits scheduled for today <br> 3. Participant selects the option on dialogue window to return to the main application screen |
 | **Exceptions** | 1.1 Participant has no habits scheduled for <br> 1.2 Application prompts the participant that there are no habits scheduled for today |
 | **Includes** | |
 | **Extends** | |
