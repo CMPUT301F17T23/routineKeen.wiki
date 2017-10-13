@@ -1,3 +1,5 @@
+[Habits](#habits)
+
 ## Habits
 
 Use Case 1:
