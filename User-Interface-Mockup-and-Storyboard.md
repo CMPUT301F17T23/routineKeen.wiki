@@ -1,4 +1,4 @@
-# User Inteface Mockup
+# User Interface Mockup
 
 
 # Storyboard
