@@ -91,7 +91,7 @@ As a participant, I want to delete a habit of mine.
 | **Participating Actors** | Participant |
 | **Goal** | Delete an existing habit |
 | **Trigger** | Participant select a habit to delete |
-| **Precondition** | Participant has a list of at least one habit to select and delete, participant knows which habit to delete |
+| **Precondition** | Participant is viewing list of habits with at least 1 habit |
 | **PostCondition** | The habit selected to be deleted by the participant is deleted |
 | **Flow** | 1. Participant select a habit from their list of habits <br> 2. App prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to delete the selected habit <br> 4. App deletes the selected habit and updates the list of participant habits |
 | **Exceptions** | 1.1 Participant does not have any habits to be selected for removal |
@@ -108,8 +108,8 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Set a 20 characters limit on habit titles and a 30 characters limit for habit reasons |
-| **Trigger** | Participant want to add a habit with title and reason for habit |
-| **Precondition** | Participant knows the title and reasoning of their addition habits, participant knows how to navigate the application and add a new habit, participant know how to edit the details such as title and reasoning for an existing habit |
+| **Trigger** | Participant selects edit habit |
+| **Precondition** | Participant is viewing list of habits with at least 1 habit |
 | **PostCondition** | All habits in application have a 20 characters max for habit title, and a 30 characters max on reasoning |
 | **Flow** | 1. Participant select the option to add a habit <br> 2. The app prompt the participant to enter the title, reason, comment, and the starting date of practicing the habit <br> 3. Participant enters the details of the habit, with a title no bigger than 20 characters and the reasoning no bigger than 30 characters <br> 4. App will save the details and add habit to participant's list of habits <br> 5. Participant selects a habit for editing <br> 6. Application prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 7. Participant select to edit habit details <br> 8. Participant changes habit title or reason for under 20 and 30 max characters and clicks save button <br> 9. Application saves the changes made by participant and returns to habit list screen |
 | **Exceptions** | 3.1 Participant's input for title or reasoing exceeds the max character limit <br> 3.2 Application notifies the participant an error had occurred relating to the habit title or reason <br> 3.3 Application prompts the participant to try again <br> 3.4 Participant provides correct input <br> 3.5 The correct information is saved by the app <br> 8.1 Participant's input for title or reasoing exceeds the max character limit <br> 8.2 Application notifies the participant an error had occured relating to the habit title or reason <br> 8.3 Application prompts the participant to try again <br> 8.4 Participant provides correct input <br> 8.5 The correct information is saved by the app|
@@ -127,7 +127,7 @@ As a participant, I want to see what habits I need to do today.
 | **Participating Actors** | Participant |
 | **Goal** | Participant is shown a list of all habits they are supposed to practice today |
 | **Trigger** | Participant selects the option to view habits scheduled for today |
-| **Precondition** | Participant knows how to navigate to the habits scheduled for today, there are habits scheduled to be practiced |
+| **Precondition** | Participant is viewing main menu |
 | **PostCondition** | Participant is shown a list of habits scheduled for today |
 | **Flow** | 1. Participant selects the option to view habits scheduled for today <br> 2. Application prompts the participant with a dialogue window containing a list of habits scheduled for today <br> 3. Participant selects the option on dialogue window to return to the main application screen |
 | **Exceptions** | 1.1 Participant has no habits scheduled for <br> 1.2 Application prompts the participant that there are no habits scheduled for today |
@@ -145,7 +145,7 @@ As a participant, I want for each habit type, a visual and statistical habit sta
 | **Participating Actors** | Participant |
 | **Goal** | To show the participant how close they are to following the scheduled habits |
 | **Trigger** | Participant selects the habit to view details |
-| **Precondition** | Participant knows which habit to select for viewing details, there exists habits for participant to view details, participant had actually scheduled habit to be practiced |
+| **Precondition** | Participant is viewing list of habits with at least 1 habit; participant must have logged at least one habit event for the habit |
 | **PostCondition** | Participant is shown how close they are to following their habit practice schedules with a visual and statistical status indicator |
 | **Flow** | 1. Participant selects desired habit from participant's list of habits <br> 2. Application prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to view details of selected habit <br> 4. Application directs participant to new layout page, showing habit schedule, habit details, and visual and statistical status indicator to how closely the habit practice schedule is being followed by participant |
 | **Exceptions** | 1.1 Participant has no habits in list |
