@@ -485,9 +485,9 @@ As a participant, I want to add, edit, or delete a habit event while offline, an
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Save changes made offline, upload changes on reconnection |
-| **Trigger** | User edits some Habit or Habit Event data |
+| **Trigger** | Participant edits some Habit or Habit Event data |
 | **Precondition** | Device is not connected to the internet |
-| **PostCondition** | Online user data correctly updated |
+| **PostCondition** | Online data correctly updated |
 | **Flow** | 1. Participant makes changes to habit list or habit event list <br> 2. System saves changes locally <br> 3. System regains internet connection <br> 4. System uploads local changes to server |
 | **Exceptions** | 1.1 Internet connection failure |
 | **Includes** | |
