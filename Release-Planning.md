@@ -9,3 +9,11 @@
 -US 01.07.01  
 -US 01.08.01  
 -Use Cases 1-8  
+### Create habit events with comment; edit & delete habit events; optional location  
+-US 02.01.01  
+-US 02.02.01  
+-US 02.04.01  
+-US 02.05.01  
+-US 02.06.01  
+-US 06.01.01  
+-Use Cases 9, 10, 12, 13, 14, 23  
