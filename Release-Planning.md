@@ -54,4 +54,4 @@
 -US 04.03.01  
 -Use Cases 18 & 19  
 
-### "wow" factor (undecided)   
+### "Wow" factor (undecided)   
