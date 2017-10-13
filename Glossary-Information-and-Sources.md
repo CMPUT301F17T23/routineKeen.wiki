@@ -1,12 +1,19 @@
 # Terms
 ### **Participant** _noun_  
 A person who is involved in an activity.  
-Source: https://www.merriam-webster.com/dictionary/participant
+Source: https://www.merriam-webster.com/dictionary/participant  
 ### **Dialogue Window** _noun_
-A window that pops up on the screen with options that the user can select.
-Source: https://techterms.com/definition/dialogbox
+A window that pops up on the screen with options that the user can select.  
+Source: https://techterms.com/definition/dialogbox  
 ### **Filter** _verb_
-### Follow
+Refining data to only what the user needs.  
+Source: https://www.techopedia.com/definition/26202/data-filtering
+### **Follow** _verb_
+A user choosing to see all of another user's posts in their content feed.  
+Source: https://www.bigcommerce.ca/ecommerce-answers/what-is-following/
+### **Database** _noun_
+A database is a collection of information that is organized so that it can be easily accessed, managed and updated.  
+Source: http://searchsqlserver.techtarget.com/definition/database
 
 # License
 Copyright 2017 Hugh Craig, Alex Ridgway, Si He, Toluwani Akindele, Mikee Villanueva
