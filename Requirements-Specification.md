@@ -165,7 +165,7 @@ As a participant, I want to add a habit event to my habit history when I have do
 | **Participating Actors** | Participant |
 | **Goal** | Participant is able to add a habit event in habit history |
 | **Trigger** | Participant selects to add a habit event to the habit history |
-| **Precondition** | Participant must have done a habit before adding the event to the habit history |
+| **Precondition** | Participant must have at least 1 habit saved |
 | **PostCondition** | Habit history shows the habit event that was done |
 | **Flow** | 1.Participant opens Habit history window <br> 2. System requests information from database <br> 3. System displays habit history contents <br> 4. Participant Chooses to add a habit event that was done <br> 5. System displays updated habit history contents |
 | **Exceptions** | 2.1 Database fails to fetch Habit history contents <br> 2.2 No habit history is displayed <br> 5.1 System does not display new habit event |
@@ -182,8 +182,8 @@ As a participant, I want a habit event to have an optional comment of no more th
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Add a comment in a habit event |
-| **Trigger** | Participant wants to add a comment to a habit event |
-| **Precondition** | Participant has at least one habit events and knows the comments the participant wants to put in |
+| **Trigger** | Participant selects habit event to edit |
+| **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | Habit event includes a comment no longer than 20 characters |
 | **Flow** | 1 . Participant selects habit events to add comments <br> 2. System prompts participant to add comments <br> 3. Participant inputs comments <br> 4. System updates habit events |
 | **Exceptions** | 3.1 Comment is longer than 20 characters <br> 4.1 System fails to update habit events |
@@ -200,8 +200,8 @@ As a participant, I want a habit event to have an optional photograph to record 
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Add a photo in habit event |
-| **Trigger** | Participant wants to add a photo to a habit event |
-| **Precondition** | Participant has at least one habit event and has a photograph to add to the habit event |
+| **Trigger** | Participant selects option to add a photo to a habit event |
+| **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | Habit event includes a photograph recording the habit event |
 | **Flow** | 1 . Participant selects habit events to add photo <br> 2. System prompts participant to add photo <br> 3. Participant uploads photo <br> 4. System updates Habit events |
 | **Exceptions** | 1.1 Habit event has photo <br> 4.1 System fails to update habit events |
@@ -219,7 +219,7 @@ As a participant, I want to view a given habit event and all its available detai
 | **Participating Actors** | Participant |
 | **Goal** | Participant is able to see details of the Habit Event  |
 | **Trigger** | Participant selects to see details of a habit event |
-| **Precondition** | Participant has Habit Events to select and knows which event they would like to choose |
+| **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | System displays details of Habit event |
 | **Flow** | 1. Participant selects Habit event from history <br> 2. System retrieves information of Habit event <br> 3. System displays information about habit event |
 | **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed |
@@ -236,8 +236,8 @@ As a participant, I want to edit the details of a habit event of mine.
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Change details of Habit event  |
-| **Trigger** | Participant wants to edit event information |
-| **Precondition** | Participant has Habit Events to select |
+| **Trigger** | Participant selects edit event information |
+| **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | System displays updated details of Habit event |
 | **Flow** | 1 . Participant selects Habit event to update from history <br> 2. System retrieves information of Habit event <br> 3. System prompts participant to edit existing information <br> 4. Participant inputs new information <br> 5. System updates and displays new details of event |
 | **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed |
@@ -254,8 +254,8 @@ As a participant, I want to delete a habit event of mine.
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Remove Habit event from history  |
-| **Trigger** | Participant chooses to delete habit |
-| **Precondition** | Participant has Habit Events to select and selected the event |
+| **Trigger** | Participant selects habit event, then delete |
+| **Precondition** | Participant is viewing list of habit events with at least 1 habit|
 | **PostCondition** | The habit event is removed |
 | **Flow** | 1 . Participant selects Habit event to remove from history <br> 2. System prompts Participant to confirm <br> 3. Participant confirms or cancels <br> 4. System removes items <br> 5.  System displays Habit events without the deleted event |
 | **Exceptions** | 4.1 System fails to delete event <br> 5.2 System restores deleted event |
