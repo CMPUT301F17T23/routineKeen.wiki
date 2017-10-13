@@ -470,4 +470,21 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | **Related Artifacts** | |
 
 ## Offline Behaviour
+
+US 07.01.01
+As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+| Use Case Name | Offline Activity |
+|---|---|
+| **Participating Actors** | participant |
+| **Goal** | Save changes made offline, upload changes on reconnection |
+| **Trigger** | User edits some Habit or Habit Event data |
+| **Precondition** | Device is not connected to the internet |
+| **PostCondition** | Online user data correctly updated |
+| **Flow** | 1. Participant makes changes to habit list or habit event list <br> 2. System saves changes locally <br> 3. System regains internet connection <br> 4. System uploads local changes to server |
+| **Exceptions** | |
+| **Includes** | |
+| **Extends** | |
+| **Related Artifacts** | |
+
 ## "Wow" Factor
