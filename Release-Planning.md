@@ -1,5 +1,5 @@
 # For Project Part 4:  
-Create habits with days of week, details, reason; edit & delete habits; view today’s habits; view habit status indicator  
+###Create habits with days of week, details, reason; edit & delete habits; view today’s habits; view habit status indicator  
 -US 01.01.01  
 -US 01.02.01  
 -US 01.03.01  
