@@ -283,7 +283,7 @@ As a system administrator, I want the storage for each photographic image to be 
 
 ## Profile
 
-Use case 18: Profile
+Use case 16: Profile
 
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
