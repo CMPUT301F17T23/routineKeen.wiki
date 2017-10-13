@@ -402,7 +402,7 @@ Use case 23: Add Location
 US 06.01.01
 As a participant, I want to optionally attach my current location to a habit event.
 
-| Use Case Name | Description |
+| Use Case Name | Add Location |
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Participant’s able to attach current location to habit event.  |
@@ -420,7 +420,7 @@ Use Case 24: Map Events
 US 06.02.01
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 
-| Use Case Name | Description |
+| Use Case Name | Map Events |
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Participant’s able to see habit events, from a filtered habit history list, on a map based on their attached locations. |
@@ -438,7 +438,7 @@ Use Case 25: Map Events Following
 US 06.03.01
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
-| Use Case Name | Description |
+| Use Case Name | Map Events Following |
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Participant’s able to see recent habit events on a map. |
@@ -451,12 +451,12 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 26
+Use Case 26: Habit events within 5 Km
 
 US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
-| Use Case Name | Description |
+| Use Case Name | Habit Events Within 5 Km |
 |---|---|
 | **Participating Actors** | Participant |
 | **Goal** | Participant finds habit events nearby. |
