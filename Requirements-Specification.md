@@ -76,7 +76,7 @@ As a participant, I want to edit the details of a habit of mine.
 | **Precondition** | Participant is viewing list of habits with at least 1 habit |
 | **PostCondition** | The details of a selected habit is edited by the participant, and saved by the app |
 | **Flow** | 1. Participant select a habit from their list of habits <br> 2. App prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to edit the details of the selected habit <br> 4. App displays new screen, showing all details of the habit selected <br> 5. Participant selects a detail and edits it <br> 6. Participant selects the save button <br> 7. App saves the changes to the habit made by the participant <br> 8. App re-directs the participant back to the list of participant habits |
-| **Exceptions** | 1.1 Participant does not have any habits to be selected for editing <br> 5.1 Participant fails to fill/fills with illegal input in a mandatory field of details for the selected habit <br> 5.2 App notifies participant that an error and occurred and prompt participant to re-enter the details <br> 5.3 Participant fills in field with correct input and hit save <br> 5.4 App saves the new details |
+| **Exceptions** | 5.1 Participant fails to fill/fills with illegal input in a mandatory field of details for the selected habit <br> 5.2 App notifies participant that an error and occurred and prompt participant to re-enter the details <br> 5.3 Participant fills in field with correct input and hit save <br> 5.4 App saves the new details |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
