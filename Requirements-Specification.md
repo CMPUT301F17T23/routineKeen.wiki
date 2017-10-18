@@ -94,7 +94,7 @@ As a participant, I want to delete a habit of mine.
 | **Precondition** | Participant is viewing list of habits with at least 1 habit |
 | **PostCondition** | The habit selected to be deleted by the participant is deleted |
 | **Flow** | 1. Participant select a habit from their list of habits <br> 2. App prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 3. Participant selects option to delete the selected habit <br> 4. App deletes the selected habit and updates the list of participant habits |
-| **Exceptions** | 1.1 Participant does not have any habits to be selected for removal |
+| **Exceptions** | |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
