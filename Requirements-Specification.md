@@ -235,15 +235,18 @@ Use Case 13: Edit Habit Event
 US 02.05.01
 As a participant, I want to edit the details of a habit event of mine.
 
+US 02.07.01
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+
 | Use Case Name | Edit Habit Event |
 |---|---|
 | **Participating Actors** | Participant |
-| **Goal** | Change details of Habit event  |
+| **Goal** | Change details of Habit event |
 | **Trigger** | Participant selects edit event information |
 | **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | System displays updated details of Habit event |
-| **Flow** | 1 . Participant selects Habit event to update from history <br> 2. System retrieves information of Habit event <br> 3. System prompts participant to edit existing information <br> 4. Participant inputs new information <br> 5. System updates and displays new details of event |
-| **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed |
+| **Flow** | 1 . Participant selects Habit event to update from history <br> 2. System retrieves information of Habit event <br> 3. System prompts participant to edit existing information <br> 4. Participant inputs new information <br> 4.1 User can upload a new event photo, change the existing one, or delete the existing one. <br> 5. System updates and displays new details of event |
+| **Exceptions** | 2.1 System fails to fetch habit event <br> 2.2 Habit event details not displayed <br> 4.1 If the photo is > 65536 it must be compressed down by the system before storage in order to successfully update this habit event with the new photo. |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
