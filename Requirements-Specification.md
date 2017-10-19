@@ -485,12 +485,12 @@ As a participant, I want to add, edit, or delete a habit event while offline, an
 | Use Case Name | Offline Activity |
 |---|---|
 | **Participating Actors** | Participant |
-| **Goal** | Save changes made offline, upload changes on reconnection |
-| **Trigger** | Participant edits some Habit or Habit Event data |
-| **Precondition** | Device is not connected to the internet |
-| **PostCondition** | Online data correctly updated |
-| **Flow** | 1. Participant makes changes to habit list or habit event list <br> 2. System saves changes locally <br> 3. System regains internet connection <br> 4. System uploads local changes to server |
-| **Exceptions** | 1.1 Internet connection failure |
+| **Goal** | Local CRUD operations related to habit events are changed locally, and then marked for execution. When connection to the server is reestablished the operations are sent, executed, and confirmed.|
+| **Trigger** | Participant executes CRUD operations on a habit event. |
+| **Precondition** | Device is not connected to the internet. |
+| **PostCondition** | Data is changed locally after CRUD operation, and when connection is reestablished the changes are sent to the server and successfully updated.|
+| **Flow** | 1. Participant does a CRUD operation on a habit event while the device is offline <br> 2. System saves changes locally <br> 3. System regains internet connection <br> 4. System uploads local changes to server |
+| **Exceptions** | |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
