@@ -114,7 +114,7 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 | **Flow** | 1. Participant select the option to add a habit <br> 2. The app prompt the participant to enter the title, reason, comment, and the starting date of practicing the habit <br> 3. Participant enters the details of the habit, with a title no bigger than 20 characters and the reasoning no bigger than 30 characters <br> 4. App will save the details and add habit to participant's list of habits <br> 5. Participant selects a habit for editing <br> 6. Application prompts participant to act on the selected habit, to view, edit details, or delete the habit <br> 7. Participant select to edit habit details <br> 8. Participant changes habit title or reason for under 20 and 30 max characters and clicks save button <br> 9. Application saves the changes made by participant and returns to habit list screen |
 | **Exceptions** | 3.1 Participant's input for title or reasoing exceeds the max character limit <br> 3.2 Application notifies the participant an error had occurred relating to the habit title or reason <br> 3.3 Application prompts the participant to try again <br> 3.4 Participant provides correct input <br> 3.5 The correct information is saved by the app <br> 8.1 Participant's input for title or reasoing exceeds the max character limit <br> 8.2 Application notifies the participant an error had occured relating to the habit title or reason <br> 8.3 Application prompts the participant to try again <br> 8.4 Participant provides correct input <br> 8.5 The correct information is saved by the app|
 | **Includes** | |
-| **Extends** | |
+| **Extends** | Add Habit, Edit Habit Details|
 | **Related Artifacts** | |
 
 Use case 7: Checking habits schedule
