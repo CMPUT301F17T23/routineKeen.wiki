@@ -169,7 +169,7 @@ As a participant, I want to add a habit event to my habit history when I have do
 | **PostCondition** | Habit history shows the habit event that was done |
 | **Flow** | 1.Participant opens Habit history window <br> 2. System requests information from database <br> 3. System displays habit history contents <br> 4. Participant Chooses to add a habit event that was done <br> 5. System displays updated habit history contents |
 | **Exceptions** | 2.1 Database fails to fetch Habit history contents <br> 2.2 No habit history is displayed <br> 5.1 System does not display new habit event |
-| **Includes** | USE CASE 7 |
+| **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -187,8 +187,8 @@ As a participant, I want a habit event to have an optional comment of no more th
 | **PostCondition** | Habit event includes a comment no longer than 20 characters |
 | **Flow** | 1 . Participant selects habit events to add comments <br> 2. System prompts participant to add comments <br> 3. Participant inputs comments <br> 4. System updates habit events |
 | **Exceptions** | 3.1 Comment is longer than 20 characters <br> 4.1 System fails to update habit events |
-| **Includes** | |
-| **Extends** | |
+| **Includes** | Add Habit Event|
+| **Extends** | Add Habit Event|
 | **Related Artifacts** | |
 
 Use Case 11: Add Habit Event Photo
@@ -205,8 +205,8 @@ As a participant, I want a habit event to have an optional photograph to record 
 | **PostCondition** | Habit event includes a photograph recording the habit event |
 | **Flow** | 1 . Participant selects habit events to add photo <br> 2. System prompts participant to add photo <br> 3. Participant uploads photo <br> 4. System updates Habit events |
 | **Exceptions** | 1.1 Habit event has photo <br> 4.1 System fails to update habit events |
-| **Includes** | |
-| **Extends** | |
+| **Includes** | Add Habit Event |
+| **Extends** | Add Habit Event |
 | **Related Artifacts** | |
 
 Use Case 12: View Habit Event
