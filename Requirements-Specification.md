@@ -196,10 +196,13 @@ Use Case 11: Add Habit Event Photo
 US 02.03.01
 As a participant, I want a habit event to have an optional photograph to record what happened.
 
+US 02.07.01
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+
 | Use Case Name | Add Habit Event Photo |
 |---|---|
 | **Participating Actors** | Participant |
-| **Goal** | Add a photo in habit event |
+| **Goal** | Add a photo in habit event, and compress photo to store it in less than 65536 bytes. |
 | **Trigger** | Participant selects option to add a photo to a habit event |
 | **Precondition** | Participant is viewing list of habit events with at least 1 habit |
 | **PostCondition** | Habit event includes a photograph recording the habit event |
@@ -263,27 +266,9 @@ As a participant, I want to delete a habit event of mine.
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 15: Restrict Photo Size
-
-US 02.07.01
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
-
-| Use Case Name | Restrict Photo Size |
-|---|---|
-| **Participating Actors** | System Administrator |
-| **Goal** | Restrict photograph size to conserve space  |
-| **Trigger** | Participant adds a picture to a habit event |
-| **Precondition** | Participant is adding picture to event |
-| **PostCondition** | The photo file is at most 65536 bytes |
-| **Flow** | 1 . System checks size of picture <br> 2. If size is greater than 65536 bytes, compress to less than 65536 bytes <br> 3. Save picture |
-| **Exceptions** | |
-| **Includes** | |
-| **Extends** | |
-| **Related Artifacts** | |
-
 ## Profile
 
-Use case 16: Profile
+Use case 15: Profile
 
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
@@ -303,7 +288,7 @@ As a participant, I want to be uniquely identifiable.
 
 ## Habit History
 
-Use case 17: View Habit History
+Use case 16: View Habit History
 
 US 04.01.01
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
@@ -321,7 +306,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 18: Filter Habit History
+Use case 17: Filter Habit History
 
 US 04.02.01
 As a participant, I want to filter my habit history list to show only a particular type of habit.
@@ -339,7 +324,7 @@ As a participant, I want to filter my habit history list to show only a particul
 | **Extends** | View Habit History|
 | **Related Artifacts** | |
 
-Use case 19: Filter habit history by habit event comment
+Use case 18: Filter habit history by habit event comment
 
 US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
@@ -359,7 +344,7 @@ As a participant, I want to filter my habit history list to show only habit even
 
 ## Habit Following and Sharing
 
-Use case 20: Habit Follow Request
+Use case 19: Habit Follow Request
 
 US 05.01.01
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
@@ -377,7 +362,7 @@ As a participant, I want to ask another participant to follow the statuses of al
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 21: Accept Follow Request
+Use case 20: Accept Follow Request
 
 US 05.02.01
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
@@ -395,7 +380,7 @@ As a participant, I want to grant another participant permission to follow the s
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use case 22: View Followed Participant's Habit Statuses
+Use case 21: View Followed Participant's Habit Statuses
 
 US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
@@ -415,7 +400,7 @@ As a participant, I want to view as a list the habit statuses of the participant
 
 ## Geolocation and Maps
 
-Use case 23: Add Location
+Use case 22: Add Location
 
 US 06.01.01
 As a participant, I want to optionally attach my current location to a habit event.
@@ -433,7 +418,7 @@ As a participant, I want to optionally attach my current location to a habit eve
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 24: Map Events
+Use Case 23: Map Events
 
 US 06.02.01
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
@@ -451,7 +436,7 @@ As a participant, I want to see a map of the habit events (that have locations) 
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 25: Map Events Following
+Use Case 24: Map Events Following
 
 US 06.03.01
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
@@ -469,7 +454,7 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | **Extends** | |
 | **Related Artifacts** | |
 
-Use Case 26: Habit events within 5 Km
+Use Case 25: Habit events within 5 Km
 
 US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
@@ -489,7 +474,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ## Offline Behaviour
 
-Use Case 27
+Use Case 26: Offline Activity
 
 US 07.01.01
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
