@@ -291,7 +291,7 @@ As a participant, I want to be uniquely identifiable.
 | Use Case Name | Profile |
 |---|---|
 | **Participating Actors** | Participant |
-| **Goal** | Participant can sign up by entering a new unique profile name, and then be uniquely identifiable while logging into the application in the future by generating a unique hash ID for the user on sign up. |
+| **Goal** | Participant can sign up by entering a new unique profile name, and then be uniquely identifiable while logging into the application in the future by generating a **unique hash ID** for the user on sign up. |
 | **Trigger** | Participant signs up for an account, or logs in with their created profile. |
 | **Precondition** | Participant is logged out of the application, or has not created a profile yet. |
 | **PostCondition** | Participant is logged into the application with their unique account, habits, etc. |
