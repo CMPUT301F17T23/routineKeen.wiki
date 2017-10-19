@@ -258,7 +258,7 @@ As a participant, I want to delete a habit event of mine.
 | **Precondition** | Participant is viewing list of habit events with at least 1 habit|
 | **PostCondition** | The habit event is removed |
 | **Flow** | 1 . Participant selects Habit event to remove from history <br> 2. System prompts Participant to confirm <br> 3. Participant confirms or cancels <br> 4. System removes items <br> 5.  System displays Habit events without the deleted event |
-| **Exceptions** | 4.1 System fails to delete event <br> 5.2 System restores deleted event |
+| **Exceptions** | 4.1 System fails to delete event |
 | **Includes** | |
 | **Extends** | |
 | **Related Artifacts** | |
