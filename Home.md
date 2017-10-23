@@ -19,6 +19,8 @@ Team Members:
 
 ## Project Part 3
 
+1. [[UML Diagram|UML Diagram]]
+
 ## Project Part 4
 
 ## Project Part 5
