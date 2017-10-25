@@ -1,4 +1,4 @@
-Open images in new tab or look in 'routineKeen/doc' for high quality version.
+**Open images in new tab or look in 'routineKeen/doc' for high quality version.**
 
 # UML Diagram
 
