@@ -1,4 +1,4 @@
-References for specific code reuse (e.g., Stack Overflow) are done inline of source files. References following are all for third-party library use excluding libraries offered by android.
+References for specific code reuse (e.g., Stack Overflow) are done inline of source files. The References following are all for third-party library use excluding libraries offered by android.
 # Third-Party Libraries Used
 * ## Google-gson
     https://github.com/google/gson
