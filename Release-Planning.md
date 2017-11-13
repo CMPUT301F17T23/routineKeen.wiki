@@ -20,11 +20,6 @@
 -US 04.01.01  
 -Use Case 17  
 
-### Add photograph to habit event (under 65536 bytes)  
--US 02.03.01  
--US 02.07.01  
--Use Cases 11 & 15  
-
 ### Unique profile  
 -US 03.01.01  
 -Use Case 16  
@@ -55,5 +50,10 @@
 -US 04.02.01  
 -US 04.03.01  
 -Use Cases 18 & 19  
+
+### Add photograph to habit event (under 65536 bytes)  
+-US 02.03.01  
+-US 02.07.01  
+-Use Cases 11 & 15  
 
 ### "Wow" factor (undecided)   
