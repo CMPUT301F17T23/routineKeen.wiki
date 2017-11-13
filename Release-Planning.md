@@ -7,8 +7,7 @@
 -US 01.05.01  
 -US 01.06.01  
 -US 01.07.01  
--US 01.08.01  
--Use Cases 1-8  
+-Use Cases 1-7  
 ### Create habit events with comment; edit & delete habit events; optional location  
 -US 02.01.01  
 -US 02.02.01  
@@ -37,6 +36,9 @@
 
 
 # For Project Part 5:  
+### Habit tracking
+-US 01.08.01  
+-Use Case 8
 ### Habit sharing & following  
 -US 05.01.01  
 -US 05.02.01  
